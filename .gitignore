@@ -1,0 +1,6 @@
+.env
+venv/
+jobs.csv
+jobs.json
+last_jobs_hash.txt
+__pycache__/
